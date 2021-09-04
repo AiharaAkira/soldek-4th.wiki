@@ -1,11 +1,11 @@
-**if**
+# **if**
 
-조건문은 if로 시작한다. 아래 그림을 보자. if 뒤의 괄호를 if절이라고 부르고, 중괄호가 감싸고 있는 구간을 then 절이라고 부르겠다. 조건문에서는 if 절의 값이 true일 때 then 절이 실행된다. if 절이 false이면 then 절은 실행되지 않는다.
+> 조건문은 if로 시작한다. 아래 그림을 보자. if 뒤의 괄호를 if절이라고 부르고, 중괄호가 감싸고 있는 구간을 then 절이라고 부르겠다. 조건문에서는 if 절의 값이 true일 때 then 절이 실행된다. if 절이 false이면 then 절은 실행되지 않는다.
 
 ​
-**else**
+# **else**
 
-if만으로는 좀 더 복잡한 상황을 처리하는데 부족하다.  if-else절은 if 절의 값이 true일 때 then절이 실행되고, false일 때 else절이 실행된다
+> if만으로는 좀 더 복잡한 상황을 처리하는데 부족하다.  if-else절은 if 절의 값이 true일 때 then절이 실행되고, false일 때 else절이 실행된다
 
 
 ````// Conditional Stmt(조건문)
