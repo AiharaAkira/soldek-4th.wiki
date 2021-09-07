@@ -11,7 +11,7 @@ file > export > java > runnable jar file`
 
 배포 프로젝트 선택 후 Finish`
 
-***
+
 
 # 2. bat 파일 만들기 (jar파일 실행)
 
